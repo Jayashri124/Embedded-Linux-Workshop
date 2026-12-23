@@ -1,0 +1,10 @@
+developers:x:1001:
+testers:x:1002:
+devops:x:1003:
+support:x:1004:
+hr:x:1005:
+finance:x:1006:
+sales:x:1007:
+marketing:x:1008:
+designers:x:1009:
+analysts:x:1010:

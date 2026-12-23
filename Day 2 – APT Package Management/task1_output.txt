@@ -1,0 +1,7 @@
+==================================
+DAY 2 - TASK 1
+APT PACKAGE STATUS CHECK
+==================================
+tree is not installed
+==================================
+TASK 1 COMPLETED
